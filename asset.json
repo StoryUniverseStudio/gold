@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "gold",
+  "title": "Gold",
+  "description": "Gold that has been handled for years, for Blender and Cycles, with a little copper in its colour, fine scratches and brown dirt in the hollows.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/gold",
+  "tags": [
+    "1800s",
+    "coin",
+    "gold",
+    "jewellery",
+    "metal",
+    "precious-metal"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
